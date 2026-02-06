@@ -1,0 +1,3 @@
+As a frequent Notes app user who often jots down ideas, reminders, and meeting points throughout the day,
+I want AI to automatically read through all of my notes, categorize them by topic, highlight the most important points, summarize lengthy entries, and even detect tasks or action items,
+so that I can quickly locate critical information, understand the main ideas without reading every note in detail, and stay organized and productive without spending time manually sorting, searching, or reviewing each note.
